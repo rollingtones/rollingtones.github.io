@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.codytuma.volta",
+      "sha256_cert_fingerprints": ["A9:33:FB:FD:54:69:0B:12:0D:A7:CE:69:99:9C:EB:DD:EE:ED:58:45:21:09:AC:8B:F2:C7:24:CA:E1:80:6D:48"]
+    }
+  }
+]
